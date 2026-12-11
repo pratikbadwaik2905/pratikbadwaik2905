@@ -1,5 +1,10 @@
 <h1 align="center">Pratik Badwaik</h1>
 <p align="center"><strong>Software Engineer · 6+ years of experience</strong></p>
+
+<p align="center">
+  <img src="./profile-banner.svg" alt="Software engineering, headless commerce, and AI integration" width="960">
+</p>
+
 <p align="center">
   <a href="https://aspdotnetpb.blogspot.com/">ASP.NET PB</a> ·
   <a href="https://aspdotnetpb.blogspot.com/p/tutorial-index.html">Tutorial Index</a> ·
