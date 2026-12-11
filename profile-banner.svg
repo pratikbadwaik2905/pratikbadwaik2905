@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+  <title id="title">Software engineering, headless commerce, and AI integration</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0b1529"/>
+      <stop offset="1" stop-color="#163355"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1" y2="0">
+      <stop stop-color="#6ee7d8"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#a5b4fc" stroke-opacity=".13"/>
+    </pattern>
+  </defs>
+  <style>
+    .trace { stroke-dasharray: 1; stroke-dashoffset: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace { animation: draw 1.35s cubic-bezier(.2,.65,.3,1) both; }
+      .node { animation: appear .45s ease-out 1s both; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+  <rect width="960" height="220" rx="20" fill="url(#background)"/>
+  <rect x="594" y="18" width="346" height="184" rx="12" fill="url(#grid)"/>
+  <path d="M622 154H692L735 110H792L838 63H906 M735 110L782 154H877" stroke="#314f72" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path class="trace" pathLength="1" d="M622 154H692L735 110H792L838 63H906" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g class="node" fill="#78e4d9">
+    <circle cx="622" cy="154" r="5"/>
+    <circle cx="735" cy="110" r="6"/>
+    <circle cx="906" cy="63" r="6"/>
+    <circle cx="877" cy="154" r="5" fill="#a5b4fc"/>
+  </g>
+  <rect x="44" y="44" width="38" height="4" rx="2" fill="#78e4d9"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="44" y="99" fill="#f8fafc" font-size="43" font-weight="700">Software Engineering</text>
+    <text x="45" y="147" fill="#d7e5fb" font-size="26" font-weight="500">Headless commerce · AI integration</text>
+  </g>
+</svg>
