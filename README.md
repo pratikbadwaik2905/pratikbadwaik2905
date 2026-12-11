@@ -1,10 +1,12 @@
 <h1 align="center">Pratik Badwaik</h1>
-<p align="center"><strong>.NET tutorials · Developer tools · Chrome extensions</strong></p>
+<p align="center"><strong>Software Engineer · 6+ years of experience</strong></p>
 <p align="center">
   <a href="https://aspdotnetpb.blogspot.com/">ASP.NET PB</a> ·
   <a href="https://aspdotnetpb.blogspot.com/p/tutorial-index.html">Tutorial Index</a> ·
-  <a href="https://aspdotnetpb.blogspot.com/search/label/Tools">Tools</a>
+  <a href="https://aspdotnetpb.blogspot.com/search/label/Tools">Developer Tools</a>
 </p>
+
+I build enterprise applications, headless commerce platforms, and AI-enabled software. My work spans full-stack development, system integrations, and deployment, with an emphasis on security, performance, and maintainability.
 
 ## Chrome extensions
 
@@ -14,6 +16,19 @@
 | 📐 **Layout Caliper** | Compare a live website with Figma, check responsive layouts, and export visual QA findings. | [**Install Layout Caliper**](https://chromewebstore.google.com/detail/layout-caliper-%E2%80%93-design-q/jipmhdfcidncedaeggklclhadgbheimi) | [Figma design QA guide](https://aspdotnetpb.blogspot.com/2026/12/meet-layout-caliper-compare-your.html) |
 | 🔎 **ElasticLens** | Query and monitor Elasticsearch clusters from Chrome. | [**Install ElasticLens**](https://chromewebstore.google.com/detail/elasticlens-%E2%80%93-elasticsear/gbicdhffglafkbkipmalbfgnfpapmokp) | [Elasticsearch extension guide](https://aspdotnetpb.blogspot.com/2026/11/elasticlens-elasticsearch-chrome-extension.html) |
 
+## Technical expertise
+
+| Area | What I work with |
+| :--- | :--- |
+| **Full-stack engineering** | C#, .NET, ASP.NET MVC, Node.js, React, JavaScript, TypeScript, and REST APIs |
+| **AI and MCP** | AI-enabled applications, Model Context Protocol, custom MCP servers, retrieval-augmented generation (RAG), AI assistants, and enterprise API integration |
+| **Headless commerce** | Znode, Shopify, and WooCommerce, with integrations for ERP, payments, shipping, tax, inventory, and third-party services |
+| **Data, search, and performance** | SQL Server, MySQL, MongoDB, Elasticsearch, Redis, database optimization, and caching |
+| **Cloud and DevOps** | AWS EC2, Docker, Docker Compose, Nginx, IIS, Cloudflare Tunnel, GitHub Actions, and CI/CD |
+| **API design and security** | REST API architecture, OAuth 2.0, Swagger/OpenAPI, Postman, and secure system integrations |
+
 ## Tutorials
 
 I write practical guides on ASP.NET Core, C#, SQL Server, and Visual Studio, with code examples and steps for debugging real issues. [Browse the tutorial index](https://aspdotnetpb.blogspot.com/p/tutorial-index.html).
+
+I’m open to connecting with developers working in AI, software engineering, automation, and digital commerce. I value clean code, collaborative engineering, and learning through practical projects.
