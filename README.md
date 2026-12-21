@@ -5,11 +5,12 @@
   <img src="./profile-banner.svg" alt="Software engineering, headless commerce, and AI integration" width="960">
 </p>
 
-<p align="center">
-  <a href="https://aspdotnetpb.blogspot.com/">ASP.NET PB</a> ·
-  <a href="https://aspdotnetpb.blogspot.com/p/tutorial-index.html">Tutorial Index</a> ·
-  <a href="https://aspdotnetpb.blogspot.com/search/label/Tools">Developer Tools</a>
-</p>
+## Websites
+
+| Website | What you’ll find | Visit |
+| :--- | :--- | :--- |
+| **MentorArcHub** | Programming tutorials, software testing courses, and practical developer guides. | [mentorarchub.com](https://www.mentorarchub.com/) |
+| **ASP.NET PB** | ASP.NET, C#, SQL Server, troubleshooting guides, and developer tutorials. | [aspdotnetpb.blogspot.com](https://aspdotnetpb.blogspot.com/) |
 
 I build enterprise applications, headless commerce platforms, and AI-enabled software. My work spans full-stack development, system integrations, and deployment, with an emphasis on security, performance, and maintainability.
 
